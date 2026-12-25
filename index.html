@@ -83,6 +83,18 @@
   .ticks input { width:18px; height:18px; accent-color:var(--gold); }
   button.button { display:inline-block; margin-top:18px; padding:12px 22px; border:0; border-radius:999px; background:var(--gold); color:#1a1406; font:600 17px Inter,system-ui,sans-serif; cursor:pointer; }
   button.button:hover { background:var(--ember); }
+  .reels { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:18px 0 6px; }
+  .reels figure { margin:0; }
+  .reels video.photo { margin:0 0 6px; aspect-ratio:9/16; object-fit:cover; }
+  .reels figcaption { text-align:center; }
+  @media (max-width:520px) { .reels { grid-template-columns:1fr; max-width:340px; margin-left:auto; margin-right:auto; } }
+  details.more { margin-top:18px; }
+  details.more > summary { display:inline-block; cursor:pointer; list-style:none; padding:12px 22px; border-radius:999px; border:1px solid var(--gold); color:var(--gold); font-weight:600; }
+  details.more > summary::-webkit-details-marker { display:none; }
+  details.more[open] > summary { margin-bottom:8px; }
+  details.more .opened, details.more[open] .closed { display:none; }
+  details.more[open] .opened { display:inline; }
+  details.more > div { margin-top:26px; }
 </style>
 </head>
 <body>
@@ -97,43 +109,30 @@
   </header>
 </div>
 <div class="rainbow-bar" aria-hidden="true"></div>
-<nav class="menu" aria-label="Sections"><ul><li><a href="#dwayne">Dwayne</a></li><li><a href="#studio">Studio</a></li><li><a href="#calavera-hour">Calavera Hour</a></li><li><a href="#anchor-ally">Anchor &amp; Ally</a></li><li><a href="#coach-alex">Coach Alex</a></li><li><a href="#momma-rockera">Chef Mamá Rockera</a></li><li><a href="#lighthouse-sessions">Lighthouse Sessions</a></li><li><a href="#obsidian-lantern">Obsidian Lantern</a></li><li><a href="#signup">Sign up</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<nav class="menu" aria-label="Sections"><ul><li><a href="#anchor-ally">Anchor &amp; Ally</a></li><li><a href="#coach-alex">Coach Alex</a></li><li><a href="#momma-rockera">Chef Mamá Rockera</a></li><li><a href="#lighthouse-sessions">Lighthouse Sessions</a></li><li><a href="#dwayne">Dwayne</a></li><li><a href="#music">Music &amp; stories</a></li><li><a href="#signup">Sign up</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 <main>
-  <section id="dwayne">
-    <h2>Meet Dwayne</h2>
-    <p>Musician, storyteller and studio producer, with over four decades in roots rock, acoustic blues and Celtic folk. I started at nine, playing guitar beside my father's fiddle, and we played together for twenty-six years across Canada.</p>
-    <p>I’m not a therapist. I’m someone who’s lived it, and music is how I’ve made it through. Everything I make comes from real life, and Glass Lantern Studios is built on that lived experience, so nobody has to face the hard stuff alone.</p>
-  </section>
-  <section id="studio">
-    <h2>The studio</h2>
-    <p>Glass Lantern Studios is a music, spoken word and storytelling house, and a harbour. Concept albums and songs that give honest shape to the heavy, unspoken things, and company for the ordinary hours.</p>
-    <ul class="rooms">
-      <li><b>The Glass Lantern</b> — the band, and the music catalogue so far</li>
-      <li><b>Tales from the Sound Hole</b> — true stories, told in my own voice</li>
-      <li><a href="#calavera-hour"><b>The Calavera Hour</b></a> — short spoken word over fingerstyle blues, about the people we miss</li>
-      <li><b>The Raven's Wire</b> — spoken word turned into music across many sounds</li>
-      <li><b>Obsidian Lantern</b> — our record label, turning real people's stories into songs. <a href="story/">Tell us your story</a></li>
-    </ul>
-    <a class="button" href="https://open.spotify.com/playlist/07V3Ng3OGGHkCG2rJt7zaB">Listen to the music</a>
-    <a class="button" href="covers/">See the album covers</a>
-  </section>
-  <section id="calavera-hour">
-    <h2>The Calavera Hour</h2>
-    <p>A spoken word series for Day of the Dead. A minute of my voice over blues guitar and Celtic pipes, remembering the people we miss and the people we used to be.</p>
-    <p><b>The first piece, for my dad, arrives November 1st.</b></p>
-  </section>
   <section id="anchor-ally">
     <h2>Anchor &amp; Ally</h2>
-    <video class="photo" controls playsinline preload="none" poster="img/anchor-ally-poster.jpg" aria-label="Anchor and Ally intro: a guitar and lantern on a misty porch, a wolf howling into a rainbow, then the Anchor and Ally logo">
-      <source src="video/anchor-ally.mp4" type="video/mp4">
-    </video>
     <p>Our virtual mental health companion for the LGBTQIA+ community, with Alex and Dwayne. Peer support and music from people who’ve lived it. Not therapy, just company on the hard days. The same lantern.</p>
+    <div class="reels">
+      <figure><video class="photo reel" controls playsinline preload="none" poster="img/coach-promo-en-poster.jpg" aria-label="Lantern Lift coaching promo: Alex lifting in the gym, Strong body, steady mind"><source src="video/coach-promo-en.mp4" type="video/mp4"></video><figcaption class="small">Lantern Lift: coaching with Alex</figcaption></figure>
+      <figure><video class="photo reel" controls playsinline preload="none" poster="img/total-rebuild-en-poster.jpg" aria-label="Total Rebuild teaser: Alex Gamboa, Peru national record holder in shot put, is coming back"><source src="video/total-rebuild-en.mp4" type="video/mp4"></video><figcaption class="small">Total Rebuild: something big is coming</figcaption></figure>
+    </div>
+    <h3>Three ways in</h3>
+    <ul class="tiers">
+      <li><div><b>Warm-Up</b><br><span class="small">The free Lighthouse Sessions every morning, plus Alex's weekly live: a short workout anyone can do at home, one strength tip and one food tip.</span></div><span class="price">Free</span></li>
+      <li><div><b>The Circle</b><br><span class="small">Everything in Warm-Up, plus a weekly group training call with Alex, a simple monthly training plan and replays of every session. Pay what you can if money's tight.</span></div><span class="price">$30/month</span></li>
+      <li><div><b>Personal Best</b><br><span class="small">One-on-one video coaching with Alex: a training plan built around your body and goals, performance nutrition coaching, and form checks on your lifts, shot put or discus. Only a few spots each week.</span></div><span class="price">$75/hour</span></li>
+    </ul>
     <p><b>How it works.</b> Join us live on TikTok, drop into the free Lighthouse Sessions in the morning, or ask for a private one-on-one with Alex or Dwayne. Come as you are. Talk, listen, or just let the music sit with you.</p>
     <p><b>Coming soon for members:</b> the Anchor &amp; Ally habit app. Pair up with a buddy, check off your daily self-care, and cheer each other on toward a shared weekly goal.</p>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Free%2015-minute%20call&amp;body=Hi%2C%20I%E2%80%99d%20like%20a%20free%2015-minute%20call.%0A%0AI%E2%80%99m%20interested%20in%3A%20Anchor%20%26%20Ally%20/%20Coaching%20with%20Alex%20/%20not%20sure%20yet%0AI%E2%80%99d%20prefer%20to%20talk%20with%3A%20Alex%20/%20Dwayne%20/%20either%0AGood%20times%20for%20me%20%28and%20my%20time%20zone%29%3A%20">Book a free 15-minute call</a>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Anchor%20%26%20Ally%20one-on-one%20request&amp;body=Hi%2C%20I%E2%80%99d%20like%20a%20one-on-one.%0A%0AI%E2%80%99d%20prefer%20to%20talk%20with%3A%20Alex%20/%20Dwayne%20/%20either%0AA%20good%20time%20for%20me%20is%3A%20">Request a one-on-one</a>
     <a class="button" href="https://discord.gg/9mcc6ddkBN">Join our Discord</a>
     <a class="button" href="https://www.instagram.com/anchorandally_/">Follow Anchor &amp; Ally on Instagram</a>
+    <video class="photo" style="margin-top:28px" controls playsinline preload="none" poster="img/anchor-ally-poster.jpg" aria-label="Anchor and Ally intro: a guitar and lantern on a misty porch, a wolf howling into a rainbow, then the Anchor and Ally logo">
+      <source src="video/anchor-ally.mp4" type="video/mp4">
+    </video>
   </section>
   <section id="coach-alex">
     <h2>Coach Alex</h2>
@@ -163,6 +162,11 @@
       <li>Built for results that last a lifetime</li>
     </ul>
     <p><b>Who it's for:</b> you're over 21, ready to go all in on your fitness, and want lasting, sustainable results.</p>
+    <h3>Two coaching tracks</h3>
+    <ul class="rooms">
+      <li><b>The Throw</b> — For athletes. Shot put and discus training and technique, with performance nutrition coaching to fuel it.</li>
+      <li><b>The Rebuild</b> — For everybody. Strength and conditioning, eating well and fat loss, built around your life.</li>
+    </ul>
     <p class="tagline">Strong body, steady mind.</p>
     <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd5EuKprIOnz8AykyViAf5pesQG9TpbTQFQGhvuqXouulg59w/viewform">Apply for coaching</a>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Free%2015-minute%20call&amp;body=Hi%2C%20I%E2%80%99d%20like%20a%20free%2015-minute%20call.%0A%0AI%E2%80%99m%20interested%20in%3A%20Anchor%20%26%20Ally%20/%20Coaching%20with%20Alex%20/%20not%20sure%20yet%0AI%E2%80%99d%20prefer%20to%20talk%20with%3A%20Alex%20/%20Dwayne%20/%20either%0AGood%20times%20for%20me%20%28and%20my%20time%20zone%29%3A%20">Book a free 15-minute call</a>
@@ -198,27 +202,57 @@
     <p style="margin-top:20px">It’s free. Get the Chatter app on your phone, follow us, and tap in when we go live.</p>
     <a class="button" href="https://preview.chattersocial.io/user/de942aec-63f0-4ccb-adc0-604ca78fa06f">Join on Chatter</a>
   </section>
-  <section id="obsidian-lantern">
-    <h2>Obsidian Lantern</h2>
-    <p class="tagline">Your story, made into a song you can keep.</p>
-    <p style="margin-top:14px">Obsidian Lantern is our record label for real people’s stories. You don’t need any talent to come through the door, just a true story, dark or light. We gather your story and your world (your era, your music, the people who matter) and turn it into a song that sounds like you.</p>
-    <div class="card" style="margin-top:18px"><p><b>Most chosen: The Keepsake.</b> One song from your story, with the lyric sheet and artwork. <b>$45</b></p><p class="small" style="margin-top:6px">Ready in about 7 days, with one round of changes.</p></div>
-    <ul class="tiers">
-      <li><div><b>The Keepsake</b><br><span class="small">One song, lyric sheet and artwork</span></div><span class="price">$45</span></li>
-      <li><div><b>The Glow</b><br><span class="small">Three songs and artwork</span></div><span class="price">$95</span></li>
-      <li><div><b>The Flame</b><br><span class="small">Six songs, half an album</span></div><span class="price">$160</span></li>
-      <li><div><b>The Lighthouse</b><br><span class="small">A ten-song album with cover</span></div><span class="price">$275</span></li>
-    </ul>
-    <h3>Add-ons</h3>
-    <ul class="tiers">
-      <li><div><b>T-shirt</b><br><span class="small">With your artwork</span></div><span class="price">$40</span></li>
-      <li><div><b>Music video</b><br><span class="small">For one song</span></div><span class="price">$40</span></li>
-      <li><div><b>Taped virtual concert</b></div><span class="price">$50</span></li>
-    </ul>
-    <p class="small" style="margin-top:14px">Prices in Canadian dollars. You pay nothing until we've read your story and agreed the rung and price together.</p>
-    <p class="small" style="margin-top:10px"><b>How it’s made:</b> your story and lyrics are shaped by a human. Production is AI-assisted using Suno.</p>
-    <p class="small" style="margin-top:6px"><b>What you get:</b> a personal keepsake. The song is yours to keep, play and share with family and friends. It isn’t for selling or streaming.</p>
-    <a class="button" href="story/">Tell us your story</a>
+  <section id="dwayne">
+    <h2>Meet Dwayne</h2>
+    <p>Musician, storyteller and studio producer, with over four decades in roots rock, acoustic blues and Celtic folk. I started at nine, playing guitar beside my father's fiddle, and we played together for twenty-six years across Canada.</p>
+    <p>I’m not a therapist. I’m someone who’s lived it, and music is how I’ve made it through. Everything I make comes from real life, and Glass Lantern Studios is built on that lived experience, so nobody has to face the hard stuff alone.</p>
+  </section>
+  <section id="music">
+    <h2>Music &amp; stories</h2>
+    <p>The music is still the heartbeat of everything we do. It's what we train to, and how we tell the story of our whole journey. Tap below for the songs, the stories and Obsidian Lantern, our label for real people's stories.</p>
+    <details class="more">
+      <summary><span class="closed">Show more</span><span class="opened">Show less</span></summary>
+          <div id="studio">
+        <h3>The studio</h3>
+        <p>Glass Lantern Studios is a music, spoken word and storytelling house, and a harbour. Concept albums and songs that give honest shape to the heavy, unspoken things, and company for the ordinary hours.</p>
+        <ul class="rooms">
+          <li><b>The Glass Lantern</b> — the band, and the music catalogue so far</li>
+          <li><b>Tales from the Sound Hole</b> — true stories, told in my own voice</li>
+          <li><a href="#calavera-hour"><b>The Calavera Hour</b></a> — short spoken word over fingerstyle blues, about the people we miss</li>
+          <li><b>The Raven's Wire</b> — spoken word turned into music across many sounds</li>
+          <li><b>Obsidian Lantern</b> — our record label, turning real people's stories into songs. <a href="story/">Tell us your story</a></li>
+        </ul>
+        <a class="button" href="https://open.spotify.com/playlist/07V3Ng3OGGHkCG2rJt7zaB">Listen to the music</a>
+        <a class="button" href="covers/">See the album covers</a>
+          </div>
+          <div id="calavera-hour">
+        <h3>The Calavera Hour</h3>
+        <p>A spoken word series for Day of the Dead. A minute of my voice over blues guitar and Celtic pipes, remembering the people we miss and the people we used to be.</p>
+        <p><b>The first piece, for my dad, arrives November 1st.</b></p>
+          </div>
+          <div id="obsidian-lantern">
+        <h3>Obsidian Lantern</h3>
+        <p class="tagline">Your story, made into a song you can keep.</p>
+        <p style="margin-top:14px">Obsidian Lantern is our record label for real people’s stories. You don’t need any talent to come through the door, just a true story, dark or light. We gather your story and your world (your era, your music, the people who matter) and turn it into a song that sounds like you.</p>
+        <div class="card" style="margin-top:18px"><p><b>Most chosen: The Keepsake.</b> One song from your story, with the lyric sheet and artwork. <b>$45</b></p><p class="small" style="margin-top:6px">Ready in about 7 days, with one round of changes.</p></div>
+        <ul class="tiers">
+          <li><div><b>The Keepsake</b><br><span class="small">One song, lyric sheet and artwork</span></div><span class="price">$45</span></li>
+          <li><div><b>The Glow</b><br><span class="small">Three songs and artwork</span></div><span class="price">$95</span></li>
+          <li><div><b>The Flame</b><br><span class="small">Six songs, half an album</span></div><span class="price">$160</span></li>
+          <li><div><b>The Lighthouse</b><br><span class="small">A ten-song album with cover</span></div><span class="price">$275</span></li>
+        </ul>
+        <h4>Add-ons</h4>
+        <ul class="tiers">
+          <li><div><b>T-shirt</b><br><span class="small">With your artwork</span></div><span class="price">$40</span></li>
+          <li><div><b>Music video</b><br><span class="small">For one song</span></div><span class="price">$40</span></li>
+          <li><div><b>Taped virtual concert</b></div><span class="price">$50</span></li>
+        </ul>
+        <p class="small" style="margin-top:14px">Prices in Canadian dollars. You pay nothing until we've read your story and agreed the rung and price together.</p>
+        <p class="small" style="margin-top:10px"><b>How it’s made:</b> your story and lyrics are shaped by a human. Production is AI-assisted using Suno.</p>
+        <p class="small" style="margin-top:6px"><b>What you get:</b> a personal keepsake. The song is yours to keep, play and share with family and friends. It isn’t for selling or streaming.</p>
+        <a class="button" href="story/">Tell us your story</a>
+          </div>
+    </details>
   </section>
   <section id="signup">
     <h2>Stay in the light</h2>
@@ -285,5 +319,6 @@
   });
 })();
 </script>
+<script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest("details");if(d&&!d.open){d.open=true;e.scrollIntoView();}}window.addEventListener("hashchange",o);o();})();</script>
 </body>
 </html>

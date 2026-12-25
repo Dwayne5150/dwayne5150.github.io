@@ -83,6 +83,18 @@
   .ticks input { width:18px; height:18px; accent-color:var(--gold); }
   button.button { display:inline-block; margin-top:18px; padding:12px 22px; border:0; border-radius:999px; background:var(--gold); color:#1a1406; font:600 17px Inter,system-ui,sans-serif; cursor:pointer; }
   button.button:hover { background:var(--ember); }
+  .reels { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:18px 0 6px; }
+  .reels figure { margin:0; }
+  .reels video.photo { margin:0 0 6px; aspect-ratio:9/16; object-fit:cover; }
+  .reels figcaption { text-align:center; }
+  @media (max-width:520px) { .reels { grid-template-columns:1fr; max-width:340px; margin-left:auto; margin-right:auto; } }
+  details.more { margin-top:18px; }
+  details.more > summary { display:inline-block; cursor:pointer; list-style:none; padding:12px 22px; border-radius:999px; border:1px solid var(--gold); color:var(--gold); font-weight:600; }
+  details.more > summary::-webkit-details-marker { display:none; }
+  details.more[open] > summary { margin-bottom:8px; }
+  details.more .opened, details.more[open] .closed { display:none; }
+  details.more[open] .opened { display:inline; }
+  details.more > div { margin-top:26px; }
 </style>
 </head>
 <body>
@@ -97,43 +109,30 @@
   </header>
 </div>
 <div class="rainbow-bar" aria-hidden="true"></div>
-<nav class="menu" aria-label="Secciones"><ul><li><a href="#dwayne">Dwayne</a></li><li><a href="#studio">Estudio</a></li><li><a href="#calavera-hour">Hora Calavera</a></li><li><a href="#anchor-ally">Anchor &amp; Ally</a></li><li><a href="#coach-alex">Coach Alex</a></li><li><a href="#momma-rockera">Chef Mamá Rockera</a></li><li><a href="#lighthouse-sessions">Lighthouse Sessions</a></li><li><a href="#obsidian-lantern">Obsidian Lantern</a></li><li><a href="#signup">Suscríbete</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
+<nav class="menu" aria-label="Secciones"><ul><li><a href="#anchor-ally">Anchor &amp; Ally</a></li><li><a href="#coach-alex">Coach Alex</a></li><li><a href="#momma-rockera">Chef Mamá Rockera</a></li><li><a href="#lighthouse-sessions">Lighthouse Sessions</a></li><li><a href="#dwayne">Dwayne</a></li><li><a href="#music">Música e historias</a></li><li><a href="#signup">Suscríbete</a></li><li><a href="#contact">Contacto</a></li></ul></nav>
 <main>
-  <section id="dwayne">
-    <h2>Conoce a Dwayne</h2>
-    <p>Músico, narrador y productor de estudio, con más de cuatro décadas en el roots rock, el blues acústico y el folk celta. Empecé a los nueve años tocando la guitarra junto al violín de mi padre, y tocamos juntos durante veintiséis años por todo Canadá.</p>
-    <p>No soy terapeuta. Soy alguien que lo ha vivido, y la música es lo que me ha ayudado a salir adelante. Todo lo que hago nace de la vida real, y Glass Lantern Studios está construido sobre esa experiencia vivida, para que nadie tenga que enfrentar lo difícil en soledad.</p>
-  </section>
-  <section id="studio">
-    <h2>El estudio</h2>
-    <p>Glass Lantern Studios es una casa de música, palabra hablada e historias, y también un puerto seguro. Álbumes conceptuales y canciones que dan forma honesta a lo pesado y lo no dicho, y compañía para las horas de todos los días.</p>
-    <ul class="rooms">
-      <li><b>The Glass Lantern</b> — la banda, y todo el catálogo musical hasta ahora</li>
-      <li><b>Tales from the Sound Hole</b> — historias reales, contadas con mi propia voz</li>
-      <li><a href="#calavera-hour"><b>The Calavera Hour</b></a> — breves piezas de palabra hablada sobre blues de fingerstyle, sobre las personas que extrañamos</li>
-      <li><b>The Raven's Wire</b> — palabra hablada convertida en música, con muchos sonidos distintos</li>
-      <li><b>Obsidian Lantern</b> — nuestro sello discográfico, que convierte las historias de personas reales en canciones. <a href="story/">Cuéntanos tu historia</a></li>
-    </ul>
-    <a class="button" href="https://open.spotify.com/playlist/07V3Ng3OGGHkCG2rJt7zaB">Escucha la música</a>
-    <a class="button" href="covers/">Ver las portadas</a>
-  </section>
-  <section id="calavera-hour">
-    <h2>La Hora Calavera</h2>
-    <p>Una serie de palabra hablada para el Día de Muertos. Un minuto de mi voz sobre guitarra blues y gaitas celtas, recordando a quienes extrañamos y a quienes solíamos ser.</p>
-    <p><b>La primera pieza, para mi papá, llega el 1 de noviembre.</b></p>
-  </section>
   <section id="anchor-ally">
     <h2>Anchor &amp; Ally</h2>
-    <video class="photo" controls playsinline preload="none" poster="../img/anchor-ally-poster.jpg" aria-label="Presentación de Anchor and Ally: una guitarra y una linterna en un porche con niebla, un lobo aullando hacia un arcoíris y luego el logo de Anchor and Ally">
-      <source src="../video/anchor-ally.mp4" type="video/mp4">
-    </video>
     <p>Nuestro acompañante virtual de salud mental para la comunidad LGBTQIA+, con Alex y Dwayne. Apoyo entre pares y música de quienes lo han vivido. No es terapia, es compañía en los días difíciles. La misma linterna.</p>
+    <div class="reels">
+      <figure><video class="photo reel" controls playsinline preload="none" poster="../img/coach-promo-es-poster.jpg" aria-label="Promo de coaching Lantern Lift: Alex levantando pesas en el gimnasio, cuerpo fuerte, mente firme"><source src="../video/coach-promo-es.mp4" type="video/mp4"></video><figcaption class="small">Lantern Lift: coaching con Alex</figcaption></figure>
+      <figure><video class="photo reel" controls playsinline preload="none" poster="../img/total-rebuild-es-poster.jpg" aria-label="Adelanto de Total Rebuild: Alex Gamboa, récord nacional de Perú en lanzamiento de bala, está de regreso"><source src="../video/total-rebuild-es.mp4" type="video/mp4"></video><figcaption class="small">Total Rebuild: algo grande se viene</figcaption></figure>
+    </div>
+    <h3>Tres formas de empezar</h3>
+    <ul class="tiers">
+      <li><div><b>Warm-Up</b><br><span class="small">Las Lighthouse Sessions gratis cada mañana, más el en vivo semanal de Alex: un entrenamiento corto que cualquiera puede hacer en casa, un consejo de fuerza y un consejo de alimentación.</span></div><span class="price">Gratis</span></li>
+      <li><div><b>The Circle</b><br><span class="small">Todo lo de Warm-Up, más una llamada grupal de entrenamiento cada semana con Alex, un plan de entrenamiento mensual sencillo y las grabaciones de todas las sesiones. Si el dinero está difícil, paga lo que puedas.</span></div><span class="price">$30/mes</span></li>
+      <li><div><b>Personal Best</b><br><span class="small">Coaching en línea 1 a 1 con Alex: un plan de entrenamiento hecho para tu cuerpo y tus metas, coaching de nutrición para el rendimiento y revisión de tu técnica en pesas, lanzamiento de bala o disco. Solo unos pocos cupos cada semana.</span></div><span class="price">$75/hora</span></li>
+    </ul>
     <p><b>Cómo funciona.</b> Acompáñanos en vivo en TikTok, únete a las Lighthouse Sessions gratis por la mañana, o pide una sesión privada con Alex o Dwayne. Ven como eres. Habla, escucha, o solo deja que la música te acompañe.</p>
     <p><b>Muy pronto para miembros:</b> la app de hábitos de Anchor &amp; Ally. Forma pareja con un compañero, marca tu autocuidado diario y anímense mutuamente hacia una meta semanal compartida.</p>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Llamada%20gratis%20de%2015%20minutos&amp;body=Hola%2C%20me%20gustar%C3%ADa%20una%20llamada%20gratis%20de%2015%20minutos.%0A%0AMe%20interesa%3A%20Anchor%20%26%20Ally%20/%20Entrenamiento%20con%20Alex%20/%20todav%C3%ADa%20no%20s%C3%A9%0APrefiero%20hablar%20con%3A%20Alex%20/%20Dwayne%20/%20cualquiera%0ABuenos%20horarios%20para%20m%C3%AD%20%28y%20mi%20zona%20horaria%29%3A%20">Reserva una llamada gratis de 15 minutos</a>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Solicitud%20de%20sesi%C3%B3n%20privada%20de%20Anchor%20%26%20Ally&amp;body=Hola%2C%20me%20gustar%C3%ADa%20una%20sesi%C3%B3n%20privada.%0A%0APrefiero%20hablar%20con%3A%20Alex%20/%20Dwayne%20/%20cualquiera%0AUn%20buen%20horario%20para%20m%C3%AD%20es%3A%20">Pide una sesión privada</a>
     <a class="button" href="https://discord.gg/9mcc6ddkBN">Únete a nuestro Discord</a>
     <a class="button" href="https://www.instagram.com/anchorandally_/">Sigue a Anchor &amp; Ally en Instagram</a>
+    <video class="photo" style="margin-top:28px" controls playsinline preload="none" poster="../img/anchor-ally-poster.jpg" aria-label="Presentación de Anchor and Ally: una guitarra y una linterna en un porche con niebla, un lobo aullando hacia un arcoíris y luego el logo de Anchor and Ally">
+      <source src="../video/anchor-ally.mp4" type="video/mp4">
+    </video>
   </section>
   <section id="coach-alex">
     <h2>Coach Alex</h2>
@@ -163,6 +162,11 @@
       <li>Hecho para resultados que duran toda la vida</li>
     </ul>
     <p><b>Para quién es:</b> tienes más de 21 años, estás listo o lista para darlo todo en tu entrenamiento y quieres resultados duraderos y sostenibles.</p>
+    <h3>Dos líneas de coaching</h3>
+    <ul class="rooms">
+      <li><b>The Throw</b> — Para atletas. Entrenamiento y técnica de lanzamiento de bala y disco, con coaching de nutrición para el rendimiento.</li>
+      <li><b>The Rebuild</b> — Para todos. Fuerza y acondicionamiento, comer bien y pérdida de grasa, adaptados a tu vida.</li>
+    </ul>
     <p class="tagline">Cuerpo fuerte, mente serena.</p>
     <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd5EuKprIOnz8AykyViAf5pesQG9TpbTQFQGhvuqXouulg59w/viewform">Postula al coaching</a>
     <a class="button" href="mailto:dogpatchsspanishfly@gmail.com?subject=Llamada%20gratis%20de%2015%20minutos&amp;body=Hola%2C%20me%20gustar%C3%ADa%20una%20llamada%20gratis%20de%2015%20minutos.%0A%0AMe%20interesa%3A%20Anchor%20%26%20Ally%20/%20Entrenamiento%20con%20Alex%20/%20todav%C3%ADa%20no%20s%C3%A9%0APrefiero%20hablar%20con%3A%20Alex%20/%20Dwayne%20/%20cualquiera%0ABuenos%20horarios%20para%20m%C3%AD%20%28y%20mi%20zona%20horaria%29%3A%20">Reserva una llamada gratis de 15 minutos</a>
@@ -198,27 +202,57 @@
     <p style="margin-top:20px">Es gratis. Descarga la app Chatter en tu teléfono, síguenos y entra cuando estemos en vivo.</p>
     <a class="button" href="https://preview.chattersocial.io/user/de942aec-63f0-4ccb-adc0-604ca78fa06f">Únete en Chatter</a>
   </section>
-  <section id="obsidian-lantern">
-    <h2>Obsidian Lantern</h2>
-    <p class="tagline">Tu historia, convertida en una canción para guardar.</p>
-    <p style="margin-top:14px">Obsidian Lantern es nuestro sello discográfico para historias de personas reales. No necesitas talento para entrar, solo una historia verdadera, oscura o luminosa. Reunimos tu historia y tu mundo (tu época, tu música, las personas que importan) y la convertimos en una canción que suena como tú.</p>
-    <div class="card" style="margin-top:18px"><p><b>La más elegida: The Keepsake.</b> Una canción de tu historia, con la letra y arte. <b>$45</b></p><p class="small" style="margin-top:6px">Lista en unos 7 días, con una ronda de cambios.</p></div>
-    <ul class="tiers">
-      <li><div><b>The Keepsake</b><br><span class="small">Una canción, la letra y arte</span></div><span class="price">$45</span></li>
-      <li><div><b>The Glow</b><br><span class="small">Tres canciones y arte</span></div><span class="price">$95</span></li>
-      <li><div><b>The Flame</b><br><span class="small">Seis canciones, medio álbum</span></div><span class="price">$160</span></li>
-      <li><div><b>The Lighthouse</b><br><span class="small">Un álbum de diez canciones con portada</span></div><span class="price">$275</span></li>
-    </ul>
-    <h3>Extras</h3>
-    <ul class="tiers">
-      <li><div><b>Camiseta</b><br><span class="small">Con tu arte</span></div><span class="price">$40</span></li>
-      <li><div><b>Video musical</b><br><span class="small">Para una canción</span></div><span class="price">$40</span></li>
-      <li><div><b>Concierto virtual grabado</b></div><span class="price">$50</span></li>
-    </ul>
-    <p class="small" style="margin-top:14px">Precios en dólares canadienses. No pagas nada hasta que hayamos leído tu historia y acordado juntos el nivel y el precio.</p>
-    <p class="small" style="margin-top:10px"><b>Cómo se hace:</b> tu historia y la letra las trabaja una persona. La producción se hace con ayuda de IA (Suno).</p>
-    <p class="small" style="margin-top:6px"><b>Qué recibes:</b> un recuerdo personal. La canción es tuya para guardarla, escucharla y compartirla con familia y amigos. No es para vender ni para plataformas de streaming.</p>
-    <a class="button" href="story/">Cuéntanos tu historia</a>
+  <section id="dwayne">
+    <h2>Conoce a Dwayne</h2>
+    <p>Músico, narrador y productor de estudio, con más de cuatro décadas en el roots rock, el blues acústico y el folk celta. Empecé a los nueve años tocando la guitarra junto al violín de mi padre, y tocamos juntos durante veintiséis años por todo Canadá.</p>
+    <p>No soy terapeuta. Soy alguien que lo ha vivido, y la música es lo que me ha ayudado a salir adelante. Todo lo que hago nace de la vida real, y Glass Lantern Studios está construido sobre esa experiencia vivida, para que nadie tenga que enfrentar lo difícil en soledad.</p>
+  </section>
+  <section id="music">
+    <h2>Música e historias</h2>
+    <p>La música sigue siendo el corazón de todo lo que hacemos. Es con lo que entrenamos, y cómo contamos la historia de todo nuestro camino. Toca abajo para ver las canciones, las historias y Obsidian Lantern, nuestro sello para historias de personas reales.</p>
+    <details class="more">
+      <summary><span class="closed">Ver más</span><span class="opened">Ver menos</span></summary>
+          <div id="studio">
+        <h3>El estudio</h3>
+        <p>Glass Lantern Studios es una casa de música, palabra hablada e historias, y también un puerto seguro. Álbumes conceptuales y canciones que dan forma honesta a lo pesado y lo no dicho, y compañía para las horas de todos los días.</p>
+        <ul class="rooms">
+          <li><b>The Glass Lantern</b> — la banda, y todo el catálogo musical hasta ahora</li>
+          <li><b>Tales from the Sound Hole</b> — historias reales, contadas con mi propia voz</li>
+          <li><a href="#calavera-hour"><b>The Calavera Hour</b></a> — breves piezas de palabra hablada sobre blues de fingerstyle, sobre las personas que extrañamos</li>
+          <li><b>The Raven's Wire</b> — palabra hablada convertida en música, con muchos sonidos distintos</li>
+          <li><b>Obsidian Lantern</b> — nuestro sello discográfico, que convierte las historias de personas reales en canciones. <a href="story/">Cuéntanos tu historia</a></li>
+        </ul>
+        <a class="button" href="https://open.spotify.com/playlist/07V3Ng3OGGHkCG2rJt7zaB">Escucha la música</a>
+        <a class="button" href="covers/">Ver las portadas</a>
+          </div>
+          <div id="calavera-hour">
+        <h3>La Hora Calavera</h3>
+        <p>Una serie de palabra hablada para el Día de Muertos. Un minuto de mi voz sobre guitarra blues y gaitas celtas, recordando a quienes extrañamos y a quienes solíamos ser.</p>
+        <p><b>La primera pieza, para mi papá, llega el 1 de noviembre.</b></p>
+          </div>
+          <div id="obsidian-lantern">
+        <h3>Obsidian Lantern</h3>
+        <p class="tagline">Tu historia, convertida en una canción para guardar.</p>
+        <p style="margin-top:14px">Obsidian Lantern es nuestro sello discográfico para historias de personas reales. No necesitas talento para entrar, solo una historia verdadera, oscura o luminosa. Reunimos tu historia y tu mundo (tu época, tu música, las personas que importan) y la convertimos en una canción que suena como tú.</p>
+        <div class="card" style="margin-top:18px"><p><b>La más elegida: The Keepsake.</b> Una canción de tu historia, con la letra y arte. <b>$45</b></p><p class="small" style="margin-top:6px">Lista en unos 7 días, con una ronda de cambios.</p></div>
+        <ul class="tiers">
+          <li><div><b>The Keepsake</b><br><span class="small">Una canción, la letra y arte</span></div><span class="price">$45</span></li>
+          <li><div><b>The Glow</b><br><span class="small">Tres canciones y arte</span></div><span class="price">$95</span></li>
+          <li><div><b>The Flame</b><br><span class="small">Seis canciones, medio álbum</span></div><span class="price">$160</span></li>
+          <li><div><b>The Lighthouse</b><br><span class="small">Un álbum de diez canciones con portada</span></div><span class="price">$275</span></li>
+        </ul>
+        <h4>Extras</h4>
+        <ul class="tiers">
+          <li><div><b>Camiseta</b><br><span class="small">Con tu arte</span></div><span class="price">$40</span></li>
+          <li><div><b>Video musical</b><br><span class="small">Para una canción</span></div><span class="price">$40</span></li>
+          <li><div><b>Concierto virtual grabado</b></div><span class="price">$50</span></li>
+        </ul>
+        <p class="small" style="margin-top:14px">Precios en dólares canadienses. No pagas nada hasta que hayamos leído tu historia y acordado juntos el nivel y el precio.</p>
+        <p class="small" style="margin-top:10px"><b>Cómo se hace:</b> tu historia y la letra las trabaja una persona. La producción se hace con ayuda de IA (Suno).</p>
+        <p class="small" style="margin-top:6px"><b>Qué recibes:</b> un recuerdo personal. La canción es tuya para guardarla, escucharla y compartirla con familia y amigos. No es para vender ni para plataformas de streaming.</p>
+        <a class="button" href="story/">Cuéntanos tu historia</a>
+          </div>
+    </details>
   </section>
   <section id="signup">
     <h2>Quédate en la luz</h2>
@@ -285,5 +319,6 @@
   });
 })();
 </script>
+<script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest("details");if(d&&!d.open){d.open=true;e.scrollIntoView();}}window.addEventListener("hashchange",o);o();})();</script>
 </body>
 </html>
